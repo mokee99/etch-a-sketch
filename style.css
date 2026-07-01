@@ -1,0 +1,33 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+
+.container {
+    width: 720px;
+    height: 720px;
+    display: flex;
+    flex-wrap: wrap;
+    outline: 2px solid #3498db;
+    background-color: white;
+}
+
+.square {
+    width: 6.25%;
+    height: 6.25%;
+}
+
+.btn {
+    width: 192px;
+    height: 48px;
+    font-size: 17px;
+    color: black;
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 48px;
+}
